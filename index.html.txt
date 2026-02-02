@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>谷村興業｜関西軽貨物配送</title>
+  <meta name="description" content="谷村興業は関西をメインに軽貨物配送業務を行っております。緊急便・チャーター便・定期便・車両および補助作業員の手配まで一貫して対応いたします。">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #111, #1b1b1b);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 34px;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+    }
+    header p {
+      opacity: 0.9;
+      font-size: 16px;
+    }
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 24px;
+      margin-bottom: 24px;
+      border-left: 4px solid #2ecc71;
+      padding-left: 12px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1c1c1c;
+      padding: 24px;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #2ecc71;
+      font-size: 18px;
+    }
+    .cta {
+      background: #2ecc71;
+      color: #000;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 14px 32px;
+      background: #000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    .contact p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #aaa;
+      background: #111;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>谷村興業</h1>
+  <p>関西を中心とした軽貨物配送業務を承っております</p>
+</header>
+
+<section>
+  <h2>事業内容</h2>
+  <p>
+    谷村興業は、関西エリアを主軸に軽貨物運送業務を行っております。  
+    企業様の物流業務を補完するパートナーとして、確実性と柔軟性を重視した配送体制を構築しております。
+  </p>
+  <ul>
+    <li>緊急配送業務</li>
+    <li>チャーター便業務</li>
+    <li>定期配送業務</li>
+    <li>車両手配業務</li>
+    <li>補助作業員手配業務</li>
+  </ul>
+</section>
+
+<section>
+  <h2>当社の特長</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>迅速かつ確実な対応</h3>
+      <p>
+        突発的な案件や時間指定を伴う配送においても、状況に応じた最適な手配を行い、確実な業務遂行に努めております。
+      </p>
+    </div>
+    <div class="card">
+      <h3>柔軟な手配体制</h3>
+      <p>
+        車両のみならず、補助作業員を含めた手配にも対応し、現場の状況に即した体制構築が可能です。
+      </p>
+    </div>
+    <div class="card">
+      <h3>地域密着型運営</h3>
+      <p>
+        関西エリアに根ざした運営により、地理特性を踏まえた効率的な配送を実現しております。
+      </p>
+    </div>
+    <div class="card">
+      <h3>信頼性重視</h3>
+      <p>
+        荷扱い・時間厳守・報告連絡を徹底し、継続的なお取引に耐えうる品質を提供いたします。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>業務開始までの流れ</h2>
+  <ol>
+    <li>お問い合わせ</li>
+    <li>業務内容の確認および条件整理</li>
+    <li>お見積り提出</li>
+    <li>業務開始</li>
+  </ol>
+</section>
+
+<section>
+  <h2>業務委託ドライバー募集</h2>
+  <p>
+    谷村興業では、業務拡大に伴い軽貨物配送業務を担っていただける
+    <strong>業務委託ドライバー</strong>を募集しております。
+  </p>
+  <ul>
+    <li>関西エリアを中心とした配送業務</li>
+    <li>車両持込可（要軽貨物車両）</li>
+    <li>継続案件あり</li>
+  </ul>
+  <p>
+    詳細条件につきましては、個別にご案内いたします。
+  </p>
+</section>
+
+<section class="contact">
+  <h2>お問い合わせ</h2>
+  <p>📞 <a href="tel:09039973193" style="color:#2ecc71;">090-3997-3193</a></p>
+  <p>📧 <a href="mailto:tanimurayuki3@gmail.com" style="color:#2ecc71;">tanimurayuki3@gmail.com</a></p>
+</section>
+
+<div class="cta">
+  <h2>お見積り・業務のご相談</h2>
+  <p>法人様からのご相談を随時受け付けております</p>
+  <a href="https://www.instagram.com/yt__transport/" target="_blank">
+    Instagramを見る
+  </a>
+</div>
+
+<footer>
+  © 谷村興業 All Rights Reserved.
+</footer>
+
+</body>
+</html>
